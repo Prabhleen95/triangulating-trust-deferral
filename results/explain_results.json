@@ -1,0 +1,128 @@
+{
+ "e1_reasons": {
+  "deferred_pct": 4.76,
+  "confidence_only_pct": 52.8,
+  "geometry_only_pct": 35.8,
+  "both_pct": 11.3
+ },
+ "e4_reasons": {
+  "0.5": {
+   "deferred_pct": 51.44,
+   "confidence_only_pct": 74.4,
+   "geometry_only_pct": 5.6,
+   "both_pct": 20.0
+  },
+  "1.0": {
+   "deferred_pct": 87.57,
+   "confidence_only_pct": 23.7,
+   "geometry_only_pct": 19.4,
+   "both_pct": 56.9
+  },
+  "2.0": {
+   "deferred_pct": 99.13,
+   "confidence_only_pct": 2.2,
+   "geometry_only_pct": 9.3,
+   "both_pct": 88.5
+  }
+ },
+ "e3_reasons": {
+  "deferred_pct": 28.86,
+  "confidence_only_pct": 93.1,
+  "geometry_only_pct": 2.6,
+  "both_pct": 4.3
+ },
+ "e3_blocks": {
+  "answered, correct": {
+   "static PE": 10.38,
+   "behavioural summary": 15.11,
+   "engineered ratios": 3.71,
+   "API calls": 70.79,
+   "mean_total_abs": 10.319,
+   "n": 13075
+  },
+  "answered, wrong (silent)": {
+   "static PE": 11.75,
+   "behavioural summary": 9.0,
+   "engineered ratios": 2.1,
+   "API calls": 77.14,
+   "mean_total_abs": 10.171,
+   "n": 130
+  },
+  "deferred, correct": {
+   "static PE": 11.59,
+   "behavioural summary": 14.15,
+   "engineered ratios": 3.7,
+   "API calls": 70.57,
+   "mean_total_abs": 10.735,
+   "n": 3197
+  },
+  "deferred, wrong": {
+   "static PE": 12.75,
+   "behavioural summary": 12.24,
+   "engineered ratios": 2.53,
+   "API calls": 72.48,
+   "mean_total_abs": 9.849,
+   "n": 2159
+  },
+  "calibration (late 2018)": {
+   "static PE": 10.92,
+   "behavioural summary": 15.03,
+   "engineered ratios": 3.15,
+   "API calls": 70.9,
+   "mean_total_abs": 10.356,
+   "n": 2461
+  }
+ },
+ "emotet": {
+  "n_deferred_correct": 2405,
+  "n_answered_correct": 3941,
+  "mean_conf_deferred": 0.8762,
+  "mean_conf_answered": 0.998,
+  "top_features_lowering_support": [
+   {
+    "feature": "api::kernel32.dll.FreeConsole",
+    "mean_shap_deferred": -1.636,
+    "mean_shap_answered": 0.964,
+    "mean_value_deferred_z": -0.746,
+    "mean_value_answered_z": 0.397
+   },
+   {
+    "feature": "pe_num_resources",
+    "mean_shap_deferred": -0.368,
+    "mean_shap_answered": 0.056,
+    "mean_value_deferred_z": 0.351,
+    "mean_value_answered_z": -0.187
+   },
+   {
+    "feature": "bh_executed_commands",
+    "mean_shap_deferred": -0.461,
+    "mean_shap_answered": -0.067,
+    "mean_value_deferred_z": 0.253,
+    "mean_value_answered_z": -0.195
+   },
+   {
+    "feature": "api::kernel32.dll.SortGetHandle",
+    "mean_shap_deferred": -0.255,
+    "mean_shap_answered": 0.037,
+    "mean_value_deferred_z": -0.373,
+    "mean_value_answered_z": -0.293
+   },
+   {
+    "feature": "bh_mutexes",
+    "mean_shap_deferred": 0.284,
+    "mean_shap_answered": 0.566,
+    "mean_value_deferred_z": -0.248,
+    "mean_value_answered_z": 0.244
+   },
+   {
+    "feature": "eng_write_read_ratio",
+    "mean_shap_deferred": -0.006,
+    "mean_shap_answered": 0.199,
+    "mean_value_deferred_z": -0.604,
+    "mean_value_answered_z": -0.574
+   }
+  ],
+  "total_support_deferred": 0.502,
+  "total_support_answered": 5.568
+ }
+}

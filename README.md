@@ -2,6 +2,8 @@
 
 Code, configuration and result files for the conference paper *Triangulating Trust in Malware Family Attribution: An Empirical Comparison of Deferral Signals under Novelty, Concept Drift and Evasion* (author: Prabhleen Kaur, University of East London).
 
+**Copyright (c) 2026 Prabhleen Kaur. All rights reserved.** This code is published for inspection only. It may not be copied, modified, redistributed or reused without the author's written permission. See [LICENSE](LICENSE).
+
 ## Contents
 
 - `experiments/exp_deferral.py`: the ten deferral signals, thresholds fitted on a calibration split at a nominal 5% false-deferral rate, and regimes E1 to E4 on the Avast-CTU CAPE corpus.
@@ -19,7 +21,7 @@ The datasets are not redistributed. Obtain them from their owners and respect th
 - Avast-CTU CAPE: https://github.com/avast/ctu-cape-dataset (labels and reports)
 - BODMAS: https://whyisyoung.github.io/BODMAS/
 
-`unified_dataset.npz` and `split_sha256.npz` are the author's pre-processed feature matrices and splits built from the Avast-CTU data (324 features, SHA-256 deduplication before any split). They are not part of this release yet. The saved deployed model (`outputs/models/fused_xgb.json`) is also not included, so E1 in the main run needs it, while `exp_seeds.py` retrains instead.
+`unified_dataset.npz` and `split_sha256.npz` are the author's pre-processed feature matrices and splits built from the Avast-CTU data (324 features, SHA-256 deduplication before any split). They are not part of this release. The saved deployed model (`outputs/models/fused_xgb.json`) is also not included, so E1 in the main run needs it, while `exp_seeds.py` retrains instead.
 
 ## Running
 
@@ -35,4 +37,4 @@ All splits and resamples use seed 42 unless a script says otherwise.
 
 ## Licence
 
-To be added by the author before publication.
+All rights reserved; see [LICENSE](LICENSE). To request permission to use the code, open an issue or contact the author.

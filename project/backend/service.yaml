@@ -1,0 +1,8 @@
+# Minimal service settings read by experiments/exp_deferral.py
+# (extracted from the deployed service's configuration).
+calibration:
+  temperature: 1.4333
+  enabled: true
+decision:
+  review_threshold: 0.6
+  open_set_margin: 0.15
